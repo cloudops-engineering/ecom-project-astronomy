@@ -1,6 +1,4 @@
 
-
-
 ---
 
 # E-Commerce DevSecOps — Day 02: Astronomy Shop Deployment
