@@ -1,5 +1,6 @@
 <img width="1478" height="718" alt="image" src="https://github.com/user-attachments/assets/ba22041b-c49a-4494-bd4e-c43c0f24a3ac" />
 
+
 ---
 
 # E-Commerce DevSecOps — Day 02: Astronomy Shop Deployment
