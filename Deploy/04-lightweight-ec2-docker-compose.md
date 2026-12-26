@@ -437,6 +437,8 @@ Inspect any service that is unhealthy, restarting or exited:
 curl -I http://127.0.0.1:8080/
 ```
 
+<img width="1912" height="941" alt="image" src="https://github.com/user-attachments/assets/23b99b2b-87e6-4f49-aeb9-6430110f27d1" />
+
 Or use a failing exit status for HTTP errors:
 
 ```bash
